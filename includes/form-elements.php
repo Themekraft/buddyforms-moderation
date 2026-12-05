@@ -30,9 +30,9 @@ function buddyforms_moderation_admin_settings_sidebar_metabox_html() {
 		'buddyforms_options[moderation_logic]',
 		array(
 			'default'       => 'Moderation is disabled<br>',
-			'one_draft'     => 'Users can create, save and edit a draft until it is submitted for moderation. Once submitted, changes cannot be made until the post is approved. However, the user can delete the submitted post before it is approved.<br>',
+			'one_draft'     => 'Users can create, save and edit a draft until it is submitted for moderation. Once submitted, changes cannot be made until the post is approved. However, the user can delete the submitted post before it is approved. Editing a published post takes it off the site until it is approved again.<br>',
 			'hidden_draft'  => 'Users can only submit a post for moderation. Drafts cannot be saved.<br>',
-			'many_drafts'   => 'Users can create as many drafts as they like and submit them for moderation. When a post is approved, all related older posts that are awaiting review get deleted. This could result in the post appearing multiple times in Edit Draft or Awaiting Moderation.<br>',
+			'many_drafts'   => 'Users can create as many drafts as they like and submit them for moderation. Editing a published post creates a new draft of it, and the published post stays on the site unchanged while that draft is reviewed. When a draft is approved, its changes replace the published post (same URL), and the other drafts of that post, submitted or not, are moved to the trash.<br>',
 			'publish_draft' => 'Users can edit and publish posts that have got approved and published before without the need for a new moderation.',
 		),
 		array(
